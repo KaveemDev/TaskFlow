@@ -1,5 +1,7 @@
 # Kronom — TaskFlow Suite ⌛
 
+![Focus — TaskFlow Showcase](assets/poster.png)
+
 > **Productivity, Deadlines & Pomodoro Focus Suite**
 
 Kronom (TaskFlow Suite) is a modern, feature-rich productivity ecosystem built with **Flutter**, **Riverpod**, and **Firebase**. It seamlessly combines comprehensive task management, interactive calendar event scheduling, customizable Pomodoro focus sessions, deep analytics and data visualizations, native home screen widgets, and real-time cloud synchronization.
